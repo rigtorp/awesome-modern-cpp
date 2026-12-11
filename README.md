@@ -113,7 +113,7 @@ Start with [SG20 Education and Recommended Videos for Teaching C++](https://blog
 * [C++ Patterns](https://cpppatterns.com/) - A repository of modern C++ patterns.
 * [C++ reference](https://en.cppreference.com/w/)🔥 - C++ reference.
 * [C++ By Example](http://cbyexample.com) - Learn C++ by Example!
-* [Modern C++ Cheatsheet](https://github.com/muqsitnawaz/modern-cpp-cheatsheet) - Best practices of modern C++, with examples.
+* [Modern C++ Cheatsheet](https://github.com/muqsitnawaz/modern-cpp-cheatsheet) - The rules of Effective Modern C++ condensed into one page: type deduction, move semantics, smart pointers and lambdas.
 
 ## About
 
